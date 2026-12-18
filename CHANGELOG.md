@@ -1,5 +1,13 @@
 # @fungi.computer/almanac
 
+## 0.2.2
+
+### Patch Changes
+
+- Changes since 0.2.1:
+
+  - fix(oyster): share package staging and preserve setup failures
+
 ## 0.2.1
 
 ### Patch Changes

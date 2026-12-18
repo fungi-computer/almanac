@@ -1,6 +1,6 @@
 {
   "name": "@fungi.computer/almanac",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "author": "Levi <levi@technomancy.dev>",
   "private": false,
   "type": "module",
@@ -16,8 +16,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "clean": "node --input-type=module --eval \"import { rm } from 'node:fs/promises'; await rm('dist', { recursive: true, force: true });\"",
     "smoke": "node examples/next-occurrence.mjs",
-    "stranger:browser": "node test/stranger/browser.mjs",
-    "prepack": "node scripts/prepare-package.mjs"
+    "stranger:browser": "node test/stranger/browser.mjs"
   },
   "dependencies": {
     "effect": "4.0.2"
