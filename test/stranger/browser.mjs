@@ -9,18 +9,19 @@ import { tmpdir } from "node:os";
 import { dirname, join, resolve, delimiter } from "node:path";
 import process from "node:process";
 import * as Schema from "effect/Schema";
+import { readPackedTarball } from "../../../../tooling/repository/src/artifacts/stranger.ts";
 
 const root = resolve(import.meta.dirname, "../..");
 const work = await mkdtemp(join(tmpdir(), "almanac-browser-stranger-"));
 let browser;
 let server;
 try {
-  const packed = JSON.parse(
-    execFileSync("pnpm", ["pack", "--json", "--pack-destination", work], {
-      cwd: root,
-      encoding: "utf8",
-    }),
-  );
+  // The package's `pack` task left its tarball; this proof never packs.
+  const packed = await readPackedTarball({
+    directory: root,
+    name: "@fungi.computer/almanac",
+  });
+  if (packed.kind === "error") throw new Error(packed.error.detail);
   const home = join(work, "home");
   await mkdir(home);
   await writeFile(

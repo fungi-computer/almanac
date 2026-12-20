@@ -1,5 +1,13 @@
 # @fungi.computer/almanac
 
+## 0.2.4
+
+### Patch Changes
+
+- Changes since 0.2.3:
+
+  - fix(tooling): read packed tarballs from the pack task in every proof
+
 ## 0.2.3
 
 ### Patch Changes
