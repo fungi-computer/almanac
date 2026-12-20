@@ -1,5 +1,13 @@
 # @fungi.computer/almanac
 
+## 0.2.3
+
+### Patch Changes
+
+- Changes since 0.2.2:
+
+  - fix(tooling): pack each package once for every stranger proof
+
 ## 0.2.2
 
 ### Patch Changes
