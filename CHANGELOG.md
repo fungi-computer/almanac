@@ -1,5 +1,13 @@
 # @fungi.computer/almanac
 
+## 0.2.5
+
+### Patch Changes
+
+- Changes since 0.2.4:
+
+  - fix(almanac): drop the pre-release install step from the README
+
 ## 0.2.4
 
 ### Patch Changes

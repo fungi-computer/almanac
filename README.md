@@ -23,9 +23,7 @@ npm install @fungi.computer/almanac effect@4.0.2
 node node_modules/@fungi.computer/almanac/examples/next-occurrence.mjs
 ```
 
-It prints `2026-10-11T09:00:00.000Z`. During release qualification, install the
-supplied Almanac `.tgz` instead of the package name. Publication is a separate
-step.
+It prints `2026-10-11T09:00:00.000Z`.
 
 The example uses the root export:
 
